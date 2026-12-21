@@ -1,0 +1,2 @@
+# Used only for validating YAML metadata and building a release.
+PyYAML==6.0.3
